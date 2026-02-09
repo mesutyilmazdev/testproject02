@@ -1,0 +1,50 @@
+============================================
+  GÜVENLİ KİŞİ TANIMA - NASIL KULLANILIR?
+============================================
+
+  Ortaokul öğrencileri için kısa adımlar:
+
+--------------------------------------------
+  ADIM 1 - İLK SEFER (Sadece bir kez)
+--------------------------------------------
+
+  "Kurulum.bat" dosyasına ÇİFT TIKLAYIN.
+
+  (Python yoksa Kurulum.bat otomatik yüklemeyi dener.
+   "Bu pencereyi KAPATIN ve tekrar çift tıklayın" yazarsa
+   pencereyi kapatıp Kurulum.bat'a tekrar çift tıklayın.)
+
+  Birkaç dakika bekleyin. "Kurulum tamamlandı!"
+  yazısını görünce ADIM 2'ye geçin.
+
+--------------------------------------------
+  ADIM 2 - PROGRAMI AÇMAK
+--------------------------------------------
+
+  Masaüstündeki "Guvenli Kisi Tanima" ikonuna
+  ÇİFT TIKLAYIN.
+
+  Kamera penceresi açılacak:
+  - Yeşil kutu = Yetkili kişi (tanıdık)
+  - Kırmızı kutu = Yetkisiz kişi (tanımadık)
+
+--------------------------------------------
+  ADIM 3 - PROGRAMI KAPATMAK
+--------------------------------------------
+
+  Kamera penceresi açıkken klavyede
+  Q tuşuna basın.
+
+--------------------------------------------
+  WINDOWS UYARI VERIRSE
+--------------------------------------------
+
+  "Windows PC'nizi korudu" gibi bir uyari cikarsa:
+  "Ek bilgi" tiklayin, ardindan "Yine de calistir" secin.
+  Bu proje egitim icindir, guvenlidir.
+
+============================================
+
+  Sorun olursa öğretmeninize danışın.
+
+============================================

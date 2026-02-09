@@ -1,0 +1,78 @@
+============================================
+  DAGITIM VE GUVENLIK - OGRETMENLER ICIN
+============================================
+
+  NOT: Proje .bat dosyalarinin Windows satir sonu (CRLF)
+  kullanmasini saglamak icin .gitattributes icerir.
+  ZIP olustururken veya indirirken bu dosyayi silmeyin;
+  boylece "'d' is not recognized" gibi hatalar onlenir.
+
+--------------------------------------------
+  DLIB / CMAKE HATASI
+--------------------------------------------
+
+  Kurulumda "dlib" veya "CMake" hatasi cikarsa:
+  Kurulum.bat otomatik olarak CMake kurmayi dener.
+  "Bu pencereyi KAPATIN ve Kurulum.bat'i tekrar
+  calistirin" yazisina uyun. Hala hata varsa
+  ogrenciye cmake.org adresinden CMake indirtip
+  "Add CMake to PATH" ile kurmasini soyleyin.
+
+============================================
+
+  Bu proje .bat ve .vbs dosyalari icerir. E-posta ve bazi
+  guvenlik yazilimlari bunlari "sucu olmayan" tehdit olarak
+  isaretleyebilir. Asagidaki yontemlerle sorunsuz dagitabilirsiniz.
+
+--------------------------------------------
+  1. ZIP'I E-POSTA ILE GONDERMEYIN
+--------------------------------------------
+
+  Gmail ve Outlook genelde ZIP icindeki .bat dosyalarini
+  zararli sayar ve ekleri engeller.
+
+  YAPIN: Projeyi asagidaki yollardan BIRI ile paylasin:
+
+  - GitHub: Repoyu acin, "Code" -> "Download ZIP" linkini
+    paylasin. Kullanici bu linke tiklayip ZIP'i indirir.
+
+  - Google Drive / OneDrive / Dropbox: ZIP dosyasini yukleyin,
+    "Link ile paylas" secenegiyle linki gonderin. E-postada
+    sadece link olsun, ek dosya olmasin.
+
+--------------------------------------------
+  2. WINDOWS UYARIRSA ("Windows PC'nizi korudu")
+--------------------------------------------
+
+  Kullanici ZIP'i acip Kurulum.bat veya run.bat'a cift tikladiginda
+  Windows SmartScreen uyarisi cikabilir.
+
+  YAPIN: "Ek bilgi" / "More info" tiklayin, ardindan
+  "Yine de calistir" / "Run anyway" secin. Bu proje egitim
+  amaclidir; kaynak kodu acik, zararli kod icermez.
+
+  Ogrencilere onceden soyleyin: "Bir uyari cikarsa 'Yine de
+  calistir' demeniz yeterli."
+
+--------------------------------------------
+  3. OKUL / KURUM ANTIVIRUSU
+--------------------------------------------
+
+  Bazi kurum antivirusleri .bat veya .vbs dosyalarini
+  engelleyebilir. IT birimine soyleyebilirsiniz:
+
+  - Proje egitim amacli, Python ile yuz tanima uygulamasi.
+  - Icerik: Kurulum.bat, run.bat, ShortcutOlustur.vbs,
+    app.py ve Python kutuphaneleri. Zararli kod yok.
+  - Gerekirse proje klasorunu veya bu dosyalari
+    guvenlik istisnasi (whitelist) olarak ekleyebilirler.
+
+--------------------------------------------
+  OZET
+--------------------------------------------
+
+  * ZIP'i e-mail ekli gondermeyin -> Link ile paylasin.
+  * Windows uyarirsa -> "Yine de calistir" secin.
+  * Okul antivirusu engellerse -> IT ile istisna talep edin.
+
+============================================
